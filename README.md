@@ -39,3 +39,5 @@ Currently expanding my expertise in Artificial Intelligence, Machine Learning, a
 ## 📫 Connect with Me
 
 📍 Greater Chicago Area, USA
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/serhii-peka/)
