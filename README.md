@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Serhii Peka 👋
 
-<!--
-**serhiipeka/serhiipeka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software QA Engineer | Python | AI & Machine Learning**
 
-Here are some ideas to get you started:
+`Python` · `SQL` · `Selenium` · `Pytest` · `TensorFlow` · `Scikit-learn`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+Software QA Engineer with 7 years of IT experience, specializing in software testing, test automation, API testing, and data validation.
+
+Currently expanding my expertise in Artificial Intelligence, Machine Learning, and Deep Learning.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python, SQL, Bash
+- **QA Automation:** Selenium, Playwright, Appium, Pytest, Postman
+- **Data Science:** Pandas, NumPy, Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn, Regression, Classification, Clustering, PCA
+- **Deep Learning:** TensorFlow, Keras, CNN, RNN, LSTM
+- **Tools:** Git, GitHub, Jenkins, Jira, Docker
+
+## 🚀 Machine Learning Portfolio
+
+- Employee Turnover Prediction
+- Bike Sharing Demand Prediction
+- Credit Card Customer Segmentation
+- Movie Recommendation System
+- Spotify Music Analysis
+- Image Classification
+
+## 📚 Currently Learning
+
+- Natural Language Processing
+- Computer Vision
+- Deep Learning Architectures
+
+## 📫 Connect with Me
+
+📍 Greater Chicago Area, USA
